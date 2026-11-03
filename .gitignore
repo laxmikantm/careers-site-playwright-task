@@ -1,0 +1,13 @@
+
+# Playwright
+package-lock.json
+node_modules/
+/.github/
+/.vscode/
+/test-results/
+/playwright-report/
+/extent-report/
+/reporters/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
